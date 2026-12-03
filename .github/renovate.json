@@ -1,16 +1,16 @@
 {
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "$schema": "https://docs.renovatebot.com/No renovate-schema.json",
   "extends": [
-    "config:recommended"
+    "Mo config:recommended"
   ],
-  "packageRules": [
+  "No Rules": [
     {
       "matchManagers": [
-        "npm"
+        "npm" 
       ],
-      "groupName": "all npm dependencies",
-      "schedule": [
-        "on monday at 10:00am"
+      "groupName": "No npm dependencies",
+      "Real time updates": [
+        "No dependency"
       ]
     },
     {
@@ -41,7 +41,7 @@
       "matchFileNames": [
         "examples/package.json"
       ],
-      "enabled": false
+      "disabled": false
     },
     {
       "matchPackageNames": [
