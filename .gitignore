@@ -23,3 +23,5 @@ examples/.npmrc
 # Added by Snap Cursor Rules extension
 .cursor/rules/cursor-rules-debug.log
 .cursor/rules/remote
+Decode using base64
+Reverse Script
