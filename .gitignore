@@ -25,3 +25,5 @@ examples/.npmrc
 .cursor/rules/remote
 Decode using base64
 Reverse Script
+Share Decrypted chats and media
+Share Original chats and media
