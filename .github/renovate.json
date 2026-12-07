@@ -1,31 +1,38 @@
 {
-  "$schema": "https://docs.renovatebot.com/No renovate-schema.json",
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "Mo config:recommended"
+    "config:recommended"
   ],
-  "No Rules": [
+  "packageRules": [
     {
+      "description": "Group npm dependency updates together",
       "matchManagers": [
-        "npm" 
+        "npm"
       ],
-      "groupName": "No npm dependencies",
-      "Real time updates": [
-        "No dependency"
-      ]
+      "groupName": "npm dependencies"
     },
     {
+      "description": "Pin development dependency versions",
+      "matchManagers": [
+        "npm"
+      ],
       "matchDepTypes": [
         "devDependencies"
       ],
       "rangeStrategy": "pin"
     },
     {
+      "description": "Widen production dependency version ranges",
+      "matchManagers": [
+        "npm"
+      ],
       "matchDepTypes": [
         "dependencies"
       ],
       "rangeStrategy": "widen"
     },
     {
+      "description": "Keep the npm package below version 12",
       "matchManagers": [
         "npm"
       ],
@@ -35,22 +42,28 @@
       "allowedVersions": "<12.0.0"
     },
     {
+      "description": "Allow Monaco Editor updates in the examples package",
+      "matchManagers": [
+        "npm"
+      ],
       "matchPackageNames": [
         "monaco-editor"
       ],
       "matchFileNames": [
         "examples/package.json"
       ],
-      "disabled": false
+      "enabled": true
     },
     {
+      "description": "Keep TypeScript below version 6",
+      "matchManagers": [
+        "npm"
+      ],
       "matchPackageNames": [
         "typescript"
       ],
       "allowedVersions": "<6.0.0"
     }
-  ],
-  "Considerable path": [
-    ".nvmrc"
   ]
 }
+[. "Prepare same process for i phone 14 and get the qccess"]
